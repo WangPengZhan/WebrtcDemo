@@ -1,0 +1,19 @@
+<Window x:Class="WebRtcWpfDemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="WebRTC WPF Demo"
+        Height="480" Width="640">
+
+	<Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition Height="3*" />
+			<RowDefinition Height="*" />
+		</Grid.RowDefinitions>
+
+		<Image Name="VideoImage" Stretch="Uniform" Grid.Row="0" />
+		<TextBox Name="LogTextBox"
+                 VerticalScrollBarVisibility="Auto"
+                 AcceptsReturn="True"
+                 Grid.Row="1" />
+	</Grid>
+</Window>
